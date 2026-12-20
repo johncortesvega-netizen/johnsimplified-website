@@ -1,27 +1,39 @@
-name: inspect-site
+name: apply-site-changes
 on:
   workflow_dispatch:
   push:
     paths:
       - '.github/workflows/inspect.yml'
 permissions:
-  contents: read
+  contents: write
 jobs:
-  inspect:
+  apply:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Inspect pages
+      - name: Remove preview text and add redirect stubs
         run: |
           python3 - <<'PY'
-          import re
-          s=open('index.html',encoding='utf-8',errors='ignore').read()
-          def clean(x): return re.sub(r'\s+',' ',re.sub(r'[A-Za-z0-9+/=_-]{60,}','<LONG>',x)).strip()
-          print('PAGE_IDS',sorted(set(re.findall(r'id=["\']page-([a-z0-9-]+)',s))))
-          i=s.find('var PAGES')
-          print('PAGES_CTX',clean(s[i:i+1400]))
-          for t in ['page-sof-art','page-downloads','links--downloads','cryptography']:
-              print('TERM',t)
-              for m in list(re.finditer(re.escape(t),s,re.I))[:4]:
-                  print(clean(s[max(0,m.start()-180):m.end()+320]))
+          import re, os
+          s=open('index.html',encoding='utf-8').read()
+          stubs={'ether':'ether','blueprint':'blueprint','cryptography-sof-art':'sof-art','links--downloads':'downloads','about-downloads':'downloads','evidence-lab':'evidence-lab'}
+          for stub,target in stubs.items():
+              assert ('id="page-'+target+'"') in s, target
+          s2,n=re.subn(r'<small>\s*Revamp preview.*?</small>','',s,flags=re.S|re.I)
+          print('removed_footer_small',n)
+          assert n==1
+          assert 'revamp preview' not in s2.lower()
+          assert 'not live yet' not in s2.lower()
+          open('index.html','w',encoding='utf-8').write(s2)
+          tpl='<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n<title>Redirecting</title>\n<link rel="canonical" href="https://johnsimplified.nl/#/__TARGET__">\n<meta http-equiv="refresh" content="0; url=/#/__TARGET__">\n<script>location.replace("/#/__TARGET__");</script>\n</head><body><p>Redirecting to <a href="/#/__TARGET__">/#/__TARGET__</a>.</p></body></html>\n'
+          for stub,target in stubs.items():
+              os.makedirs(stub,exist_ok=True)
+              open(stub+'/index.html','w',encoding='utf-8').write(tpl.replace('__TARGET__',target))
+              print('stub',stub,'->','/#/'+target)
           PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html ether blueprint cryptography-sof-art links--downloads about-downloads evidence-lab
+          git diff --cached --stat
+          git commit -m "Remove revamp preview text and add redirect stubs"
+          git push
