@@ -73,7 +73,7 @@ summary{font-family:Newsreader,serif;font-size:20px;font-weight:600;cursor:point
 details p{color:var(--muted);margin:8px 0 0}
 .corpus{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
 .corpus .card{padding:16px 18px}.corpus h3{font-size:20px;margin:4px 0}.corpus p{font-size:14px}
-@media(max-width:760px){.corpus{grid-template-columns:1fr}}
+@media(max-width:760px){.recordrow{grid-template-columns:1fr!important}.corpus{grid-template-columns:1fr}}
 .quote{font-family:Newsreader,serif;font-style:italic;font-size:clamp(22px,3.5vw,30px);text-align:center;max-width:760px;margin:36px auto}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
 .fact{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px}.fact b{font-family:Newsreader,serif;font-size:24px;display:block;color:var(--amber)}.fact span{font-size:13px;color:var(--muted)}
@@ -81,7 +81,7 @@ details p{color:var(--muted);margin:8px 0 0}
 .pager a{padding:11px 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:800;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
 footer{margin-top:56px;background:var(--nav);color:#fbeed3;padding:44px 20px calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center}
 footer h2{color:#f2c879;margin:0}footer p{font-family:Newsreader,serif;font-size:21px;margin:8px}footer small{opacity:.7}
-@media(max-width:760px){.abouthead{flex-direction:column;text-align:center}.abouthead .sub{margin-inline:auto}.updates,.facts{grid-template-columns:1fr 1fr}.grid,.grid2{grid-template-columns:1fr}.floppies{grid-template-columns:1fr 1fr}.detail,.split{grid-template-columns:1fr}.index span{display:none}ol.principles{columns:1}.tabs a{font-size:13px;padding:7px 10px}}
+@media(max-width:760px){.recordrow{grid-template-columns:1fr!important}.abouthead{flex-direction:column;text-align:center}.abouthead .sub{margin-inline:auto}.updates,.facts{grid-template-columns:1fr 1fr}.grid,.grid2{grid-template-columns:1fr}.floppies{grid-template-columns:1fr 1fr}.detail,.split{grid-template-columns:1fr}.index span{display:none}ol.principles{columns:1}.tabs a{font-size:13px;padding:7px 10px}}
 </style></head><body>
 <nav aria-label="Pages"><span class="brand">John Simplified</span><div class="tabs" id="tabs"></div></nav>
 <main class="wrap">
@@ -107,19 +107,20 @@ footer h2{color:#f2c879;margin:0}footer p{font-family:Newsreader,serif;font-size
 <div class="card"><span class="tag">Proposed</span><h3>The model</h3><p>Ether, GPA, the protocols, the overlays: a model to test, break or improve. Checkable beats believable.</p></div>
 <div class="card"><span class="tag">Open</span><h3>Still unknown</h3><p>The physical reality of ether, unfilled variables in SoF/ART — labelled open on purpose, never dressed up as fact.</p></div>
 </div>
-<h4>Latest from the record</h4>
+<div style="display:grid;grid-template-columns:300px 1fr;gap:18px;align-items:start;margin-top:16px" class="recordrow"><div><div class="card" style="margin-top:16px"><span class="tag">TikTok</span><h3>@johnsimplified</h3><p>Pinned video — start here.</p><blockquote class="tiktok-embed" cite="https://vm.tiktok.com/YG7Fkdg34/" data-video-id="" style="max-width:240px;margin:14px 0"><section><a href="https://vm.tiktok.com/YG7Fkdg34/" target="_blank" rel="noopener">Watch pinned video on TikTok ↗</a></section></blockquote><script async src="https://www.tiktok.com/embed.js"></script><div class="links"><a href="https://vm.tiktok.com/YG7Fkdg34/" target="_blank" rel="noopener">Watch pinned video ↗</a><a href="https://www.tiktok.com/@johnsimplified" target="_blank" rel="noopener">TikTok profile ↗</a></div></div>
+</div><div><h4>Latest from the record</h4>
 <div class="timeline">
 <div><time>20 Dec 2026</time><b>Cheat Sheet to the Universe v1.3 locked</b><p>31-page pastel edition, locked after two external audit rounds. Chargefield, Local Chargefield and Ether as three separate things.</p></div>
 <div><time>20 Dec 2026</time><b>Overlay receipts: eight subjects at 30 statements each</b><p>Trump, Putin, Merkel, Macron, Zelenskyy, Xi Jinping, Modi and Lula — 30 statements per subject over a 10-year tenure, paraphrase-labelled.</p></div>
 <div><time>20 Dec 2026</time><b>Skeleton CI green, backbone reproduction gate live</b><p>The 393 lock was independently reproduced; the packaging and CI gate now guard it without touching the locked file.</p></div>
 <div><time>19 Dec 2026</time><b>Architecture canon locked</b><p>Backbone anchors, Skeleton motors, Overlay System generates receipts. Backbone + Skeleton = keeping truth anchored while exploring.</p></div>
 </div>
+</div></div>
 <h4>Latest on Threads</h4><div class="grid">
 <a class="card" href="https://www.threads.com/@johnnysimplified/post/DhLnQCfgP86" target="_blank" rel="noopener"><span class="tag">20 Dec 2026</span><img loading="lazy" src="assets/threads-website.webp" alt="Threads post image" style="width:100%;height:160px;object-fit:cover;border-radius:12px;margin:10px 0"><h3>Website rebuilt</h3><p>My website just got rebuilt. Completely. johnsimplified.nl — every download, every receipt, checkable.</p><span class="go">Open on Threads ↗</span></a>
 <a class="card" href="https://www.threads.com/@johnnysimplified/post/DhJP3KdAGSA" target="_blank" rel="noopener"><span class="tag">19 Dec 2026</span><img loading="lazy" src="assets/threads-ether.webp" alt="Threads post image" style="width:100%;height:160px;object-fit:cover;border-radius:12px;margin:10px 0"><h3>Ether is real as a field of charge</h3><p>Manifestation, karma, reincarnation, cupid — charge in motion through the field.</p><span class="go">Open on Threads ↗</span></a>
 <a class="card" href="https://www.threads.com/@johnnysimplified/post/DhKQ47IAIRg" target="_blank" rel="noopener"><span class="tag">19 Dec 2026</span><img loading="lazy" src="assets/threads-cheat.webp" alt="Threads post image" style="width:100%;height:160px;object-fit:cover;border-radius:12px;margin:10px 0"><h3>Cheat Sheet to the Universe</h3><p>Chargefield. Ether. The 5 protocols. Spark Stack. 393 theorems. Locked Dec 20 2026.</p><span class="go">Open on Threads ↗</span></a>
 </div>
-<div class="card" style="margin-top:16px"><span class="tag">TikTok</span><h3>@johnsimplified</h3><p>Pinned video — start here.</p><blockquote class="tiktok-embed" cite="https://www.tiktok.com/@johnsimplified/video/7719923529730379041" data-video-id="7719923529730379041" style="max-width:240px;margin:14px 0"><section><a href="https://vm.tiktok.com/YG7Fkdg34/" target="_blank" rel="noopener">Watch pinned video on TikTok ↗</a></section></blockquote><script async src="https://www.tiktok.com/embed.js"></script><div class="links"><a href="https://vm.tiktok.com/YG7Fkdg34/" target="_blank" rel="noopener">Watch pinned video ↗</a><a href="https://www.tiktok.com/@johnsimplified" target="_blank" rel="noopener">TikTok profile ↗</a></div></div>
 <h2 style="margin-top:44px">Everything, one tab away</h2>
 <p class="sub">Each tab is its own page with the full story. Start anywhere:</p>
 <div class="grid" id="homecards"></div>
