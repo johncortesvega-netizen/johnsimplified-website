@@ -11,19 +11,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Inspect routes
+      - name: Inspect pages
         run: |
           python3 - <<'PY'
           import re
           s=open('index.html',encoding='utf-8',errors='ignore').read()
           def clean(x): return re.sub(r'\s+',' ',re.sub(r'[A-Za-z0-9+/=_-]{60,}','<LONG>',x)).strip()
-          m=re.search(r'PAGES\s*=\s*\[(.*?)\]',s,re.S)
-          print('PAGES_RAW',clean(m.group(0))[:1200] if m else None)
-          for pat in ['location.hash','hashchange','showPage']:
-              print('PAT',pat,len(re.findall(re.escape(pat),s)))
-              for mm in list(re.finditer(re.escape(pat),s))[:4]:
-                  print(clean(s[max(0,mm.start()-160):mm.end()+220]))
-          for t in ['ether','blueprint','cryptography-sof-art','cryptography','sof-art','links--downloads','links','downloads','about-downloads','about','evidence-lab']:
-              print('TERM',t,len(re.findall(re.escape(t),s,re.I)))
-          print('HREFS',sorted(set(re.findall(r'href=["\'](#[^"\']+)',s)))[:80])
+          print('PAGE_IDS',sorted(set(re.findall(r'id=["\']page-([a-z0-9-]+)',s))))
+          i=s.find('var PAGES')
+          print('PAGES_CTX',clean(s[i:i+1400]))
+          for t in ['page-sof-art','page-downloads','links--downloads','cryptography']:
+              print('TERM',t)
+              for m in list(re.finditer(re.escape(t),s,re.I))[:4]:
+                  print(clean(s[max(0,m.start()-180):m.end()+320]))
           PY
