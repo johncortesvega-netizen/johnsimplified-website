@@ -33,7 +33,7 @@ h4{font-family:Newsreader,serif;font-size:24px;margin:36px 0 8px;padding:10px 16
 .updates{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px;text-align:left}
 .upd{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}.upd b{font-family:Newsreader,serif;font-size:32px;display:block;color:var(--amber)}.upd span{font-size:13.5px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
-.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}.archivecards{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.archivecards>.card{display:flex;flex-direction:column;height:100%}.archivecards h3{line-height:1.15;min-height:2.3em;margin:0 0 14px}.archivecards img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;text-decoration:none;display:block}
 a.card:hover{border-color:var(--amber)}.card p{color:var(--muted);margin:0;font-size:15px}
 .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--peach);color:var(--ink)}
@@ -429,7 +429,7 @@ footer h2{color:#f2c879;margin:0}footer p{font-family:Newsreader,serif;font-size
 <div class="card"><span class="tag">66 pages</span><h3>Aletheia + Ether — Cheat Sheet Master</h3><p>The master cheat sheet behind the locked v1.3: the ether model and Aletheia in one long-form record.</p></div>
 <div class="card"><span class="tag">102 pages</span><h3>CHEATSHEET V1</h3><p>The extended edition of the 66-page master — labelled honestly as what it is, duplicates and all. Trust the record you can check.</p></div>
 </div>
-<h4>Archive</h4><p class="prose">This is where it started. March 2026, dedicated to the woman on the other side of the noise.</p><div class="grid2">
+<h4>Archive</h4><p class="prose">This is where it started. March 2026, dedicated to the woman on the other side of the noise.</p><div class="grid2 archivecards">
 <div class="card"><h3>Sydney Protocol — Architect's Checklist</h3><img loading="lazy" src="assets/sydney-archive.webp" alt="Sydney Protocol archive poster" style="width:100%;border-radius:12px"></div>
 <div class="card"><h3>GPA — Final Operational Report V7.0</h3><img loading="lazy" src="assets/gpa-archive.webp" alt="Global Peace Architecture archive poster" style="width:100%;border-radius:12px"></div></div>
 <p class="quote">“A mirror, not a throne.”</p>
