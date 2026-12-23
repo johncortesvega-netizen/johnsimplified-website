@@ -122,9 +122,9 @@ footer h2{color:#f2c879;margin:0}footer p{font-family:Newsreader,serif;font-size
 <a class="card" href="https://www.threads.com/@johnnysimplified/post/DhJP3KdAGSA" target="_blank" rel="noopener"><span class="tag">19 Dec 2026</span><img loading="lazy" src="assets/threads-ether.webp" alt="Threads post image" style="width:100%;height:160px;object-fit:cover;border-radius:12px;margin:10px 0"><h3>Ether is real as a field of charge</h3><p>Manifestation, karma, reincarnation, cupid — charge in motion through the field.</p><span class="go">Open on Threads ↗</span></a>
 <a class="card" href="https://www.threads.com/@johnnysimplified/post/DhKQ47IAIRg" target="_blank" rel="noopener"><span class="tag">19 Dec 2026</span><img loading="lazy" src="assets/threads-cheat.webp" alt="Threads post image" style="width:100%;height:160px;object-fit:cover;border-radius:12px;margin:10px 0"><h3>Cheat Sheet to the Universe</h3><p>Chargefield. Ether. The 5 protocols. Spark Stack. 393 theorems. Locked Dec 20 2026.</p><span class="go">Open on Threads ↗</span></a>
 </div>
-<h2 style="margin-top:44px">Everything, one tab away</h2>
-<p class="sub">Detail lives on each tab’s own page. Start anywhere:</p>
-<div class="grid" id="homecards"></div>
+
+
+
 <p class="quote">“Break the theorem stack, or improve it. That is the invitation.”</p>
 </section>
 
@@ -459,11 +459,10 @@ var PAGES=[
 ["sof-art","Cryptography (SoF + ART)","SoF Shield of Field + ART Anchor Rebound","Cryptography across NOW, NEAR and FAR."],
 ["downloads","About & Downloads","About + Source downloads","Every app, repo and document, checkable."]
 ];
-var tabs=document.getElementById('tabs'),cards=document.getElementById('homecards');
+var tabs=document.getElementById('tabs');
 PAGES.forEach(function(p){
   var a=document.createElement('a');a.href='#/'+p[0];a.textContent=p[1];a.dataset.page=p[0];tabs.appendChild(a);
-  if(p[0]!=='home'){var c=document.createElement('a');c.className='card';c.href='#/'+p[0];
-    c.innerHTML='<span class="tag">'+p[1]+'</span><h3>'+p[2]+'</h3><p>'+p[3]+'</p><span class="go">Open tab →</span>';cards.appendChild(c);}
+  
 });
 function route(){
   var id=(location.hash.replace('#/','')||'home');
