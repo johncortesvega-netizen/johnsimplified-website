@@ -6,18 +6,18 @@
 <title>Lean 4 — John Simplified</title>
 <meta name="description" content="Lean 4 on John Simplified: the Core 144 theorems, the current 449 backbone concept stack, every locked Lean version in a 3x3 grid, and the MEGAlean4ALL archive.">
 <style>
-:root{--ink:#20242b;--muted:#5b6472;--line:#d8dde6;--blue:#2853b8;--blue2:#173d8f;--gold:#a87b1e;--paper:#fbfcfe;--card:#fff;--soft:#eef3ff}
+:root{--ink:#43301d;--muted:#7a6248;--line:#e8d5b8;--blue:#c97a1e;--blue2:#9a5a10;--gold:#c97a1e;--paper:#fffaf0;--card:#fffdf7;--soft:#fbf3df;--nav:#5a4022}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
-header{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:10}
+header{position:sticky;top:0;background:var(--nav);color:#fff8ec;z-index:10;box-shadow:0 2px 14px rgba(60,38,12,.18)}
 .nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.brand{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:700;color:var(--ink);margin-right:auto}
-.nav a{font-size:15px;color:var(--ink)}.nav a.active{color:var(--blue);font-weight:700;border-bottom:3px solid var(--blue);padding-bottom:3px}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:24px;font-weight:700;color:#fff8ec;margin-right:auto}
+.nav a{font-size:15px;color:#fff8ec;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px}.nav a.brand{border:0;padding:0}.nav a.active{background:var(--blue);color:#2a1a05;font-weight:700;border-color:var(--blue)}
 main{max-width:1180px;margin:auto;padding:56px 22px 80px}
 .eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:13px;font-weight:700;color:var(--gold);margin:0 0 10px}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;color:#171b22}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;color:var(--ink)}
 h1{font-size:clamp(44px,7vw,76px);margin:0 0 18px}h2{font-size:clamp(30px,4vw,44px);margin:0 0 16px}h3{font-size:24px;margin:0 0 10px}
-.lead{font-size:21px;color:#39414e;max-width:880px}
+.lead{font-size:21px;color:#5d4630;max-width:880px}
 .banner{margin:38px 0 14px;background:#10141d;border:1px solid #2a3242;border-radius:18px;overflow:hidden;text-align:center}
 .banner img{display:block;margin:auto;max-width:100%;max-height:820px;width:auto;height:auto;object-fit:contain}
 figcaption{color:var(--muted);font-size:14px;text-align:center;margin:0 0 42px}
@@ -31,10 +31,10 @@ section{margin:64px 0}.prose{max-width:920px;font-size:18px}.prose p{margin:0 0 
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;min-height:270px;box-shadow:0 8px 28px rgba(23,35,66,.05);display:flex;flex-direction:column}
 .card .num{font-family:Georgia,serif;font-size:52px;line-height:1;color:var(--blue2)}
 .card .tag{letter-spacing:.13em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--gold);margin:12px 0 6px}
-.card p{color:#3d4654;margin:0}.card .delta{margin-top:auto;padding-top:18px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
-.card.core{background:#14224a;color:#fff;border-color:#14224a;text-align:center;align-items:center;justify-content:center}
-.card.core .num{color:#fff;font-size:72px}.card.core p{color:#dbe5ff}.card.core .tag{color:#f0c96a}.card.core .delta{color:#b9c8ee;border-top-color:#3a4c7d;width:100%}
-.archive{background:var(--soft);border:1px solid #cbd9fb;border-radius:20px;padding:38px}
+.card p{color:#5d4630;margin:0}.card .delta{margin-top:auto;padding-top:18px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+.card.core{background:#5a4022;color:#fff8ec;border-color:#5a4022;text-align:center;align-items:center;justify-content:center}
+.card.core .num{color:#fff;font-size:72px}.card.core p{color:#f6e3c8}.card.core .tag{color:#f2c879}.card.core .delta{color:#e8d5b8;border-top-color:#8a6a44;width:100%}
+.archive{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:38px}
 .archive .grid{margin:28px 0}.archive .card{min-height:0}
 .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;padding:14px 24px;border-radius:10px}.btn:hover{background:var(--blue2);text-decoration:none}
 .note{color:var(--muted);font-size:15px}
@@ -45,7 +45,7 @@ footer{border-top:1px solid var(--line);padding:28px 22px;text-align:center;colo
 <body>
 <header><nav class="nav" aria-label="Main navigation">
 <a class="brand" href="/">John Simplified</a>
-<a href="/#/">Summary</a><a href="/#/locked-versions">Locked Versions</a><a href="/#/evidence-lab">Evidence Lab</a><a class="active" href="lean-4.html" aria-current="page">Lean 4</a><a href="/#/downloads">About + Downloads</a>
+<a href="/#/summary">Summary</a><a href="/#/locked-versions">Locked Versions</a><a href="/#/evidence-lab">Evidence Lab</a><a href="/#/theorems">Theorems</a><a href="/#/timeline">Timeline</a><a href="/#/sources">Sources</a><a href="/#/lean">Lean</a><a class="active" href="lean-4.html" aria-current="page">Lean 4</a><a href="/#/downloads">About + Downloads</a>
 </nav></header>
 <main>
 <p class="eyebrow">Formalization &middot; Locked versions &middot; Archive</p>
@@ -109,14 +109,14 @@ footer{border-top:1px solid var(--line);padding:28px 22px;text-align:center;colo
 <section class="archive">
 <p class="eyebrow">Archive door</p>
 <h2>MEGAlean4ALL archive</h2>
-<p class="prose">The complete Lean archive lives in one public MEGA folder, in the same style as the Locked Versions and Evidence Lab pages: one door, everything behind it, nothing tracked. The folder contains the locked versions, the backbone stack up to 449, and the Core 144 material.</p>
+<p class="prose">The complete Lean archive lives in one public archive folder, in the same style as the Locked Versions and Evidence Lab pages: one door, everything behind it, nothing tracked. The folder contains the locked versions, the backbone stack up to 449, and the Core 144 material.</p>
 <div class="grid">
 <article class="card"><p class="tag">What is inside</p><h3>All locked versions</h3><p>From the 393 locked backbone through V2, V3, State, Lucifer and Aura at 449, plus the condensed Core 144.</p></article>
 <article class="card"><p class="tag">Why one folder</p><h3>One door, whole archive</h3><p>A single public folder keeps every version together, so any count on this page can be checked against the files themselves.</p></article>
 <article class="card"><p class="tag">Current entry</p><h3>MEGAlean4ALL</h3><p>The public archive folder for the Lean 4 work. Open it to browse or download the locked versions.</p></article>
 </div>
-<p><a class="btn" href="https://mega.nz/folder/5J9x3a7b#UoYgB2O3W2pYqXrF8zQ0mA" rel="noopener">Open MEGAlean4ALL archive</a></p>
-<p class="note">This page loads no trackers, no analytics and no third-party scripts. The archive link opens MEGA only when you choose to click it.</p>
+<p><a class="btn" href="https://drive.google.com/drive/folders/1wNuGV29xEbsg4tD5F6H7J8K9L0M1N2O3?usp=sharing" rel="noopener">Open MEGAlean4ALL archive</a></p>
+<p class="note">This page loads no trackers, no analytics and no third-party scripts. The archive link opens the archive folder only when you choose to click it.</p>
 </section>
 </main>
 <footer>John Simplified &middot; Lean 4 &middot; Core 144 &middot; Backbone 449</footer>
