@@ -7,12 +7,12 @@
 <meta name="description" content="Lean 4: Core 144 theorems, the 449 backbone concept stack, all locked versions and the MEGAlean4ALL archive.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,500&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:#fffaf0;--paper:#fbf3df;--ink:#43301d;--muted:#7a6248;--amber:#c97a1e;--amber2:#f2c879;--peach:#f6d7b8;--line:#e8d5b8;--card:#fffdf7;--nav:#5a4022}
 @media(prefers-color-scheme:dark){:root{--bg:#241a12;--paper:#2e2116;--ink:#f4e7d3;--muted:#c9ad8a;--line:#5a4022;--card:#332619;--nav:#1c130c}}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(circle at 20% 0%,#ffe7bd 0,transparent 34rem),radial-gradient(circle at 90% 10%,#ffd6a3 0,transparent 28rem),var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.6}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.6}
 a{color:var(--amber);text-underline-offset:3px}
 nav{position:sticky;top:0;z-index:10;background:var(--nav);color:#fff8ec;padding:10px 14px}
 .tabs{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
@@ -20,13 +20,13 @@ nav{position:sticky;top:0;z-index:10;background:var(--nav);color:#fff8ec;padding
 .tabs a:hover{background:#ffffff22}
 .tabs a[aria-current="page"]{background:var(--amber2);color:#4a2f16;border-color:var(--amber2)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px 70px}
-.page{padding-top:34px}
+.page{padding-top:34px;text-align:center}.page p{max-width:780px;margin-left:auto;margin-right:auto}.page ul{text-align:left;max-width:780px;margin-left:auto;margin-right:auto}
 .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:800;color:var(--amber);margin:0 0 8px}
 h1{font-family:Newsreader,Georgia,serif;font-size:clamp(34px,5.5vw,54px);line-height:1.05;margin:0 0 12px}
-h2{font-family:Newsreader,Georgia,serif;font-size:clamp(26px,3.5vw,36px);line-height:1.15;margin:34px 0 10px}
+h2{font-family:Newsreader,Georgia,serif;font-size:clamp(26px,3.5vw,36px);line-height:1.15;margin:30px 0 10px}
 h3{font-family:Newsreader,Georgia,serif;font-size:23px;line-height:1.2;margin:0 0 8px}
-.lead{font-size:19px;max-width:860px}
-.banner{margin:26px 0 8px;background:var(--nav);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:center}
+.lead{font-size:clamp(19px,3.2vw,24px);max-width:780px;color:var(--muted);margin:14px auto}
+.banner{margin:22px auto 8px;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:0 18px 40px #d7a52a26;overflow:hidden;text-align:center}
 .banner img{display:block;margin:0 auto;max-width:100%;max-height:820px;width:auto;height:auto}
 figcaption{color:var(--muted);font-size:14px;text-align:center;margin:0 0 10px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
@@ -35,12 +35,12 @@ figcaption{color:var(--muted);font-size:14px;text-align:center;margin:0 0 10px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
 .grid3 .card{min-height:250px;display:flex;flex-direction:column}
 .num{font-family:Newsreader,Georgia,serif;font-size:48px;line-height:1;color:var(--amber)}
-.tag{letter-spacing:.12em;text-transform:uppercase;font-size:11px;font-weight:800;color:var(--amber);margin:10px 0 4px}
-.delta{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-.core{background:var(--nav);color:#fff8ec;text-align:center;align-items:center;justify-content:center}
-.core .num{color:var(--amber2);font-size:68px}.core .tag{color:var(--amber2)}.core .delta{color:var(--peach);border-top-color:#ffffff44;width:100%}
-.archive{margin-top:34px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px}
-.btn{display:inline-block;background:var(--amber);color:#fff8ec;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 20px;margin-top:14px}
+.tag{display:inline-block;text-transform:uppercase;padding:5px 9px;border-radius:999px;background:var(--paper);color:var(--ink);font-weight:800;font-size:11px;letter-spacing:.08em;margin:12px 0 4px}.card p{color:var(--muted);font-size:15px}
+.delta{margin-top:auto;padding-top:14px;line-height:1.9;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.core{background:var(--peach);color:var(--ink);border-color:var(--amber);text-align:center;align-items:center;justify-content:center}
+.core .num{color:var(--amber);font-size:68px}.core .tag{background:var(--card);color:var(--ink)}.core .delta{color:var(--muted);border-top-color:var(--line);width:100%}
+.archive{margin-top:30px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;background:var(--amber);color:#fffdf7;text-decoration:none;font-weight:800;border:1px solid var(--amber);padding:12px 18px;margin-top:14px}
 .note{color:var(--muted);font-size:14px}
 footer{color:var(--muted);border-top:1px solid var(--line);margin-top:44px;padding-top:18px}
 @media(max-width:760px){.split,.grid3{grid-template-columns:1fr}.tabs a{font-size:13px;padding:7px 10px}}
@@ -75,15 +75,15 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:44px;paddi
 <h2>Every locked Lean version, 3 × 3</h2>
 <p>Eight locked steps of the backbone, arranged around the condensed core they produced. Read left to right, top to bottom for the growth of the stack; the center is what it condenses to.</p>
 <div class="grid3">
-<article class="card"><div class="num">393</div><p class="tag">Locked backbone</p><h3>393 — Locked</h3><p>The original locked backbone: the first complete, frozen concept stack from which every later version grows.</p><p class="delta">The starting lock</p></article>
-<article class="card"><div class="num">402</div><p class="tag">Doorpost step</p><h3>402 — Dreams &amp; Black Hole</h3><p>The first growth beyond the lock: the dreams and black-hole additions carried the stack from 393 to 402.</p><p class="delta">393 + 9</p></article>
-<article class="card"><div class="num">409</div><p class="tag">Doorpost step</p><h3>409 — Eyes</h3><p>The eyes layer completed the doorpost steps and set up the neutral layer that became V2.</p><p class="delta">402 + 7</p></article>
-<article class="card"><div class="num">414</div><p class="tag">V2</p><h3>414 — V2</h3><p>Version 2: the neutral layer added on top of 409, locked as the second full version of the stack.</p><p class="delta">409 + 5 · V2</p></article>
-<article class="card core"><div class="num">144</div><p class="tag">The condensation</p><h3>144 — Core</h3><p>The current core theorems: the load-bearing heart condensed from the full backbone, shown in the poster above.</p><p class="delta">12 × 12 · center of the grid</p></article>
-<article class="card"><div class="num">426</div><p class="tag">V3</p><h3>426 — V3</h3><p>Version 3: the Oliver layer carried V2 from 414 to 426 and locked as the third full version.</p><p class="delta">414 + 12 · V3</p></article>
-<article class="card"><div class="num">440</div><p class="tag">State</p><h3>440 — State</h3><p>The State layer: the next named expansion after V3, locked at 440 before the final two steps.</p><p class="delta">426 + 14</p></article>
-<article class="card"><div class="num">445</div><p class="tag">Lucifer</p><h3>445 — Lucifer</h3><p>The Lucifer step: five concepts added on top of State and locked as its own version at 445.</p><p class="delta">440 + 5</p></article>
-<article class="card"><div class="num">449</div><p class="tag">Aura · Current</p><h3>449 — Aura</h3><p>Aura is the current top of the backbone concept stack — the full 449 from which Core 144 is condensed.</p><p class="delta">445 + 4 · current backbone</p></article>
+<article class="card"><div class="num">393</div><p class="tag">Locked backbone</p><h3>393 — Locked</h3><p>The original locked backbone: the first complete, frozen concept stack from which every later version grows.</p><p class="delta">The starting lock<br><a href="https://github.com/johncortesvega-netizen/ether-logic-backbone" rel="noopener">Lean file: 393 backbone repo ↗</a></p></article>
+<article class="card"><div class="num">402</div><p class="tag">Doorpost step</p><h3>402 — Dreams &amp; Black Hole</h3><p>The first growth beyond the lock: the dreams and black-hole additions carried the stack from 393 to 402.</p><p class="delta">393 + 9<br><a href="https://github.com/johncortesvega-netizen/ether-logic-backbone" rel="noopener">Backbone + addons ↗</a></p></article>
+<article class="card"><div class="num">409</div><p class="tag">Doorpost step</p><h3>409 — Eyes</h3><p>The eyes layer completed the doorpost steps and set up the neutral layer that became V2.</p><p class="delta">402 + 7<br><a href="https://github.com/johncortesvega-netizen/ether-logic-backbone" rel="noopener">Backbone + addons ↗</a></p></article>
+<article class="card"><div class="num">414</div><p class="tag">V2</p><h3>414 — V2</h3><p>Version 2: the neutral layer added on top of 409, locked as the second full version of the stack.</p><p class="delta">409 + 5 · V2<br><a href="assets/lean/LogicBackbone414.lean">LogicBackbone414.lean ↓</a></p></article>
+<article class="card core"><div class="num">144</div><p class="tag">The condensation</p><h3>144 — Core</h3><p>The current core theorems: the load-bearing heart condensed from the full backbone, shown in the poster above.</p><p class="delta">12 × 12 · center of the grid<br><a href="https://drive.google.com/drive/folders/1wNuGV29j1kS_ZJc0xkFxIu-nBUalqq7H" rel="noopener">Core 144 in MEGAlean4ALL ↗</a></p></article>
+<article class="card"><div class="num">426</div><p class="tag">V3</p><h3>426 — V3</h3><p>Version 3: the Oliver layer carried V2 from 414 to 426 and locked as the third full version.</p><p class="delta">414 + 12 · V3<br><a href="https://drive.google.com/drive/folders/1tRDaiCgCDvPi9KWbRBjyeTcAAo32IWkD" rel="noopener">426 CheatSheet (Drive) ↗</a></p></article>
+<article class="card"><div class="num">440</div><p class="tag">State</p><h3>440 — State</h3><p>The State layer: the next named expansion after V3, locked at 440 before the final two steps.</p><p class="delta">426 + 14<br><a href="https://drive.google.com/drive/folders/1wNuGV29j1kS_ZJc0xkFxIu-nBUalqq7H" rel="noopener">440 State in MEGAlean4ALL ↗</a></p></article>
+<article class="card"><div class="num">445</div><p class="tag">Lucifer</p><h3>445 — Lucifer</h3><p>The Lucifer step: five concepts added on top of State and locked as its own version at 445.</p><p class="delta">440 + 5<br><a href="https://drive.google.com/drive/folders/1wNuGV29j1kS_ZJc0xkFxIu-nBUalqq7H" rel="noopener">445 Lucifer in MEGAlean4ALL ↗</a></p></article>
+<article class="card"><div class="num">449</div><p class="tag">Aura · Current</p><h3>449 — Aura</h3><p>Aura is the current top of the backbone concept stack — the full 449 from which Core 144 is condensed.</p><p class="delta">445 + 4 · current backbone<br><a href="https://drive.google.com/drive/folders/1wNuGV29j1kS_ZJc0xkFxIu-nBUalqq7H" rel="noopener">449 Aura in MEGAlean4ALL ↗</a></p></article>
 </div>
 <section class="archive">
 <p class="eyebrow">Archive door</p>
